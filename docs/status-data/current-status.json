@@ -1,5 +1,5 @@
 {
   "overall": "operational",
-  "services": [{"name": "API Service", "operational": true, "responseTime": 392}, {"name": "Database", "operational": true, "responseTime": 32}, {"name": "Web Application", "operational": true, "responseTime": 201}],
-  "lastUpdated": "2026-12-26T13:43:10.430Z"
+  "services": [{"name": "API Service", "operational": true, "responseTime": 286}, {"name": "Database", "operational": true, "responseTime": 213}, {"name": "Web Application", "operational": true, "responseTime": 87}],
+  "lastUpdated": "2026-12-26T13:49:35.279Z"
 }
